@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivek Gouttam | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Glass Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.glass:hover {
+    transform: scale(1.03);
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeIn 1.5s ease;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #38bdf8;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Section */
+section {
+    padding: 20px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* Scroll Animation */
+.hidden {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Vivek Gouttam</h1>
+    <p>MCA Student | Web Developer</p>
+</header>
+
+<section>
+
+<div class="glass hidden">
+    <h2>About Me</h2>
+    <p>I am an MCA student from Poornima University passionate about web development and software engineering.</p>
+</div>
+
+<div class="glass hidden">
+    <h2>Skills</h2>
+    <p>Java, Python, C++, HTML, CSS, JavaScript, MySQL</p>
+</div>
+
+<div class="glass hidden">
+    <h2>Projects</h2>
+    <h3>Student Management System</h3>
+    <p>Web app to manage student records.</p>
+
+    <h3>Portfolio Website</h3>
+    <p>Modern personal portfolio with responsive design.</p>
+</div>
+
+<div class="glass hidden">
+    <h2>Contact</h2>
+    <p>Email: vivekgouttam08383@gmail.com</p>
+    <p>Phone: 9351366198</p>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 Vivek Gouttam</p>
+</footer>
+
+<script>
+// Scroll Animation
+const elements = document.querySelectorAll('.hidden');
+
+window.addEventListener('scroll', () => {
+    elements.forEach(el => {
+        const position = el.getBoundingClientRect().top;
+        if(position < window.innerHeight - 100) {
+            el.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
